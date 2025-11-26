@@ -5,8 +5,8 @@ Jetson Orin Nano Expansion Header Connections:
 For UART we need Pin 6, Pin 8, Pin 10
 Jetson -> AK60-6 <- Battery
 
-
-
+Jetson RX --------------TX Motor
+Jetson TX --------------RX Motor
 
 
 
