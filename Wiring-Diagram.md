@@ -15,4 +15,4 @@ Jetson -> AK60-6 <- Battery
 
 
 
-<img width="500" height="600" alt="image" src="https://github.com/user-attachments/assets/8c462035-4cad-4f68-a7db-aa7307206d91" />
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/8c462035-4cad-4f68-a7db-aa7307206d91" />
