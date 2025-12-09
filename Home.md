@@ -25,3 +25,6 @@ Welcome to the motor-module wiki!
         - Current control mode (4 bytes)
         - Encoder angle (4 bytes)
         - Outer encoder angle (4 bytes)
+
+# Install Package
+uv pip install -e
