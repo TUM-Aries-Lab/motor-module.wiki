@@ -28,3 +28,8 @@ Welcome to the motor-module wiki!
 
 # Install Package
 uv pip install -e
+
+
+make test [no hardware]
+make test-hardware [only hardware]
+make test-all [everything]
