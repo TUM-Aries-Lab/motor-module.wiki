@@ -295,6 +295,4 @@ All control functions include safety limits:
 
 The motor controller automatically logs warnings when attempting to exceed limits and clamps values to safe ranges before transmission over UART.
 
----
 
-*This documentation is part of a thesis project on motor control for exosuit applications using the CubeMars AK60-6 motor with UART communication protocol.*
