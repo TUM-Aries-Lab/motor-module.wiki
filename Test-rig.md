@@ -2,4 +2,7 @@
 
 Most mounting holes are fastened with **M6** screws.  
 **M3** screws are used only for the **spool** and the **AK60 mount**.
-<img width="1340" height="1048" alt="Bild_alle_Bauteile_für_Teststation" src="https://github.com/user-attachments/assets/a8bf910a-cdb0-4f9d-b905-1e6645f66823" />
+
+**2.5mm** screws are used for the 2 IMU's.
+
+<img width="1504" height="1008" alt="image" src="https://github.com/user-attachments/assets/4285ae94-c048-4d92-bb2d-b78fb4f0b683" />
