@@ -1,13 +1,13 @@
 AK60 Wires_
-*Black -> GND
+* Black -> GND
 
-*Yellow -> RX
+* Yellow -> RX
 
-*Green -> TX
+* Green -> TX
 
-*Blue -> CAN Low
+* Blue -> CAN Low
 
-*White -> CAN High
+* White -> CAN High
 
 
 
