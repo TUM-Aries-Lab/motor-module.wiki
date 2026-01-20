@@ -1,3 +1,14 @@
+AK60 Wires_
+Black -> GND
+Yellow -> RX
+Green -> TX
+
+Blue -> CAN Low
+White -> CAN High
+
+
+
+
 Jetson Orin Nano Expansion Header Connections:
 
 
